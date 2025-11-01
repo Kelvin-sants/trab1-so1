@@ -1,2 +1,9 @@
 O pipeline é um mecanismo de comunicação entre processos que permite que a saída de um processo seja usada como entrada de outro.
 Ele funciona como um canal (ou tubo) que transporta dados de um processo produtor para um processo consumidor.
+
+Para compilar e executar:
+
+Obrigatório estar no WSL ou Linux:
+
+gcc pipeline.c -o pipeline
+./pipeline
